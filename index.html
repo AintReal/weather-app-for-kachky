@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<form id="form" autocomplete="off">
+  <input id="cityInput" placeholder="Enter city" autofocus>
+  <ul id="suggestions"></ul>
+</form>
+<div id="result" hidden>
+  <span id="icon"></span>
+  <h1 id="temp"></h1>
+  <p id="desc" class="desc"></p>
+  <p id="city" class="city"></p>
+  <div class="stats">
+    <div>Feels<span id="feels"></span></div>
+    <div>Humidity<span id="humidity"></span></div>
+    <div>Wind<span id="wind"></span></div>
+  </div>
+</div>
+<p id="error" class="error" hidden>City not found</p>
+<script src="script.js"></script>
+</body>
+</html>
